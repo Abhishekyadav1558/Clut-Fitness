@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CLUT FITNESS | Admin Login</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Login CSS -->
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+
+    <section class="login-page">
+
+        <!-- Background Overlay -->
+        <div class="login-overlay"></div>
+
+        <!-- Logo -->
+        <a href="../index.html" class="login-logo">
+            CLUT <span>FITNESS</span>
+        </a>
+
+        <!-- Login Card -->
+        <div class="login-container">
+
+            <div class="login-header">
+
+                <h1>ADMIN <span>LOGIN</span></h1>
+
+                <p>
+                    Login to manage Clut Fitness Gym.
+                </p>
+
+            </div>
+
+            <!-- Login Form -->
+            <form class="login-form" id="loginForm">
+
+                <!-- Email -->
+                <div class="login-input">
+
+                    <label for="email">EMAIL ADDRESS</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+                <!-- Password -->
+                <div class="login-input">
+
+                    <label for="password">PASSWORD</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                </div>
+
+                <!-- Login Message -->
+                <div id="loginMessage" role="alert"></div>
+
+                <!-- Login Button -->
+                <button type="submit" class="login-submit" id="loginButton">
+                    LOGIN NOW
+                </button>
+
+            </form>
+
+            <!-- Back Home -->
+            <a href="../index.html" class="back-home">
+                ← BACK TO HOME
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Login JavaScript -->
+    <script src="../js/admin.js"></script>
+
+</body>
+
+</html>

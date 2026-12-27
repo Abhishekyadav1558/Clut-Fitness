@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLUT FITNESS | Payments</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/payments.css">
+</head>
+<body>
+
+    <div class="dashboard-layout">
+
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                CLUT <span>FITNESS</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="members.html">Members</a>
+                <a href="memberships.html">Memberships</a>
+                <a href="payments.html" class="active">Payments</a>
+                <a href="messages.html">Messages</a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">LOGOUT</button>
+        </aside>
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <h1>PAYMENT <span>MANAGEMENT</span></h1>
+                    <p>Manage all gym member payments.</p>
+                </div>
+            </header>
+
+            <section class="dashboard-card">
+
+                <div class="section-header">
+                    <h2>ALL PAYMENTS</h2>
+                    <button id="addPaymentBtn" class="primary-btn">
+                        + ADD PAYMENT
+                    </button>
+                </div>
+
+                <div id="paymentFormContainer" style="display:none;">
+
+                    <h2 id="paymentFormTitle">ADD NEW PAYMENT</h2>
+
+                    <form id="paymentForm">
+
+                        <input type="hidden" id="paymentId">
+
+                        <div class="form-group">
+                            <label for="paymentMember">SELECT MEMBER</label>
+                            <select id="paymentMember" required>
+                                <option value="">Select Member</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="paymentMembership">MEMBERSHIP PLAN</label>
+                            <select id="paymentMembership" required>
+                                <option value="">Select Membership</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="paymentAmount">AMOUNT (₹)</label>
+                            <input type="number" id="paymentAmount"
+                                placeholder="Enter amount" min="0"
+                                step="0.01" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="paymentDate">PAYMENT DATE</label>
+                            <input type="date" id="paymentDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="paymentMethod">PAYMENT METHOD</label>
+                            <select id="paymentMethod" required>
+                                <option value="">Select Method</option>
+                                <option value="Cash">Cash</option>
+                                <option value="UPI">UPI</option>
+                                <option value="Card">Card</option>
+                                <option value="Bank Transfer">Bank Transfer</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="paymentStatus">PAYMENT STATUS</label>
+                            <select id="paymentStatus" required>
+                                <option value="Paid">Paid</option>
+                                <option value="Pending">Pending</option>
+                                <option value="Failed">Failed</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="transactionId">TRANSACTION ID</label>
+                            <input type="text" id="transactionId"
+                                placeholder="Optional transaction ID">
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" id="savePaymentBtn"
+                                class="primary-btn">SAVE PAYMENT</button>
+
+                            <button type="button" id="cancelPaymentBtn"
+                                class="secondary-btn">CANCEL</button>
+                        </div>
+
+                    </form>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>MEMBER</th>
+                                <th>PLAN</th>
+                                <th>AMOUNT</th>
+                                <th>DATE</th>
+                                <th>METHOD</th>
+                                <th>STATUS</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="paymentsTableBody">
+                            <tr>
+                                <td colspan="8">Loading Payments...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="../js/admin.js"></script>
+
+</body>
+</html>

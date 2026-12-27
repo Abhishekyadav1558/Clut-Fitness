@@ -1,0 +1,176 @@
+/* MEMBERSHIP PAGE */
+.dashboard-card {
+    width: 100%;
+    padding: 30px;
+    background: #101b14;
+    border: 1px solid rgba(162, 255, 39, 0.15);
+    border-radius: 12px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.section-header h2,
+#membershipFormTitle {
+    color: #a2ff27;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* BUTTONS */
+.primary-btn,
+.secondary-btn {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #a2ff27;
+    color: #080e0b;
+}
+
+.primary-btn:hover {
+    background: #8ee51d;
+}
+
+.secondary-btn {
+    background: #303b33;
+    color: #fff;
+}
+
+.secondary-btn:hover {
+    background: #455448;
+}
+
+/* MEMBERSHIP FORM */
+#membershipFormContainer {
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(162, 255, 39, 0.2);
+    border-radius: 10px;
+    background: #0b140e;
+}
+
+#membershipFormTitle {
+    margin-bottom: 25px;
+}
+
+#membershipForm {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    color: #a2ff27;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    background: #080e0b;
+    color: #fff;
+    border: 1px solid #354238;
+    border-radius: 5px;
+    outline: none;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #a2ff27;
+}
+
+.form-group select option {
+    background: #101b14;
+    color: #fff;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+/* TABLE */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 17px 14px;
+    text-align: left;
+    border-bottom: 1px solid #263329;
+}
+
+th {
+    color: #a2ff27;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+td {
+    color: #ddd;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: rgba(162, 255, 39, 0.04);
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+    .dashboard-card {
+        padding: 18px;
+    }
+
+    #membershipForm {
+        grid-template-columns: 1fr;
+    }
+
+    .section-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .form-actions {
+        flex-wrap: wrap;
+    }
+}

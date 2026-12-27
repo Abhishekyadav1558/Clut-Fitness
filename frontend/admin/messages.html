@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Messages | Clut Fitness</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/messages.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                CLUT <span>FITNESS</span>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">Dashboard</a>
+                <a href="members.html">Members</a>
+                <a href="memberships.html">Memberships</a>
+                <a href="payments.html">Payments</a>
+                <a href="messages.html" class="active">Messages</a>
+
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">
+                LOGOUT
+            </button>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+
+            <div class="page-heading">
+
+                <h1>CONTACT MESSAGES</h1>
+
+                <p>
+                    Manage and review messages received from website visitors.
+                </p>
+
+            </div>
+
+            <!-- MESSAGES TABLE -->
+            <div class="dashboard-card messages-table-container">
+
+                <div class="table-heading">
+                    <h2>ALL MESSAGES</h2>
+                    <span>CONTACT RECORDS</span>
+                </div>
+
+                <div class="table-responsive">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Subject</th>
+                                <th>Message</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="messagesTableBody">
+
+                            <tr>
+                                <td colspan="8">
+                                    Loading Messages...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- ADMIN JAVASCRIPT -->
+    <script src="../js/admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLUT FITNESS | Memberships</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/memberships.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            CLUT <span>FITNESS</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="members.html">Members</a>
+            <a href="memberships.html" class="active">Memberships</a>
+            <a href="payments.html">Payments</a>
+            <a href="messages.html">Messages</a>
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">LOGOUT</button>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <h1>MEMBERSHIP <span>MANAGEMENT</span></h1>
+            <p>Create and manage gym membership plans.</p>
+        </header>
+
+        <section class="dashboard-card">
+
+            <div class="section-header">
+                <h2>ALL MEMBERSHIP PLANS</h2>
+                <button type="button" id="addMembershipBtn" class="primary-btn">
+                    + ADD MEMBERSHIP
+                </button>
+            </div>
+
+            <div id="membershipFormContainer" style="display:none;">
+
+                <h2 id="membershipFormTitle">ADD NEW MEMBERSHIP</h2>
+
+                <form id="membershipForm">
+
+                    <input type="hidden" id="membershipId">
+
+                    <div class="form-group">
+                        <label for="planName">PLAN NAME</label>
+                        <input type="text" id="planName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="planDuration">DURATION (DAYS)</label>
+                        <input type="number" id="planDuration" min="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="planPrice">PRICE (₹)</label>
+                        <input type="number" id="planPrice" min="0" step="0.01" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="planStatus">STATUS</label>
+                        <select id="planStatus" required>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="planDescription">DESCRIPTION</label>
+                        <textarea id="planDescription" rows="3"></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" id="saveMembershipBtn" class="primary-btn">
+                            SAVE MEMBERSHIP
+                        </button>
+
+                        <button type="button" id="cancelMembershipBtn" class="secondary-btn">
+                            CANCEL
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>PLAN NAME</th>
+                            <th>DURATION</th>
+                            <th>PRICE</th>
+                            <th>STATUS</th>
+                            <th>DESCRIPTION</th>
+                            <th>ACTION</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="membershipsTableBody">
+                        <tr>
+                            <td colspan="7">Loading Memberships...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/admin.js"></script>
+
+</body>
+</html>

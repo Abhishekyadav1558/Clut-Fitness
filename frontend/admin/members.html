@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CLUT FITNESS | Member Management</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/members.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                CLUT <span>FITNESS</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="members.html" class="active">Members</a>
+                <a href="memberships.html">Memberships</a>
+                <a href="payments.html">Payments</a>
+                <a href="messages.html">Messages</a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">
+                LOGOUT
+            </button>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+
+            <div class="page-heading">
+                <h1>MEMBER MANAGEMENT</h1>
+                <p>Manage all Clut Fitness gym members from here.</p>
+            </div>
+
+            <!-- ADD MEMBER BUTTON -->
+            <button id="addMemberBtn">
+                + ADD NEW MEMBER
+            </button>
+
+            <!-- MEMBER FORM -->
+            <div class="dashboard-card" id="memberFormContainer"
+                style="display: none; margin-bottom: 30px;">
+
+                <h2 id="formTitle">ADD NEW MEMBER</h2>
+
+                <form id="memberForm">
+
+                    <input type="hidden" id="memberId">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="memberName">FULL NAME</label>
+                            <input type="text" id="memberName"
+                                placeholder="Enter full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="memberEmail">EMAIL ADDRESS</label>
+                            <input type="email" id="memberEmail"
+                                placeholder="Enter email address">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="memberPhone">PHONE NUMBER</label>
+                            <input
+                                type="tel"
+                                id="memberPhone"
+                                placeholder="Enter 10 digit mobile number"
+                                maxlength="10"
+                                minlength="10"
+                                pattern="[0-9]{10}"
+                                inputmode="numeric"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="memberGender">GENDER</label>
+                            <select id="memberGender">
+                                <option value="">Select Gender</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="joiningDate">JOINING DATE</label>
+                            <input type="date" id="joiningDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="membershipId">SELECT MEMBERSHIP PLAN</label>
+                            <select id="membershipId">
+                                <option value="">Select Membership Plan</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="planPrice">MEMBERSHIP PRICE (₹)</label>
+                            <input
+                                type="number"
+                                id="planPrice"
+                                placeholder="Enter member's price"
+                                min="0"
+                                step="0.01"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="memberStatus">STATUS</label>
+                            <select id="memberStatus">
+                                <option value="Active">Active</option>
+                                <option value="Inactive">Inactive</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="memberAddress">ADDRESS</label>
+                            <textarea id="memberAddress" rows="3"
+                                placeholder="Enter full address"></textarea>
+                        </div>
+
+                    </div>
+
+                    <div class="form-actions">
+
+                        <button type="submit" id="saveMemberBtn">
+                            SAVE MEMBER
+                        </button>
+
+                        <button type="button" id="cancelMemberBtn">
+                            CANCEL
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- MEMBERS TABLE -->
+            <div class="dashboard-card members-table-card">
+
+                <div class="table-heading">
+                    <h2>ALL MEMBERS</h2>
+                    <span>MEMBER RECORDS</span>
+                </div>
+
+                <div class="table-responsive">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>NAME</th>
+                                <th>EMAIL</th>
+                                <th>PHONE</th>
+                                <th>GENDER</th>
+                                <th>JOINING DATE</th>
+                                <th>STATUS</th>
+                                <th>ACTIONS</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="membersTableBody">
+
+                            <tr>
+                                <td colspan="8">
+                                    Loading Members...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- ADMIN JAVASCRIPT -->
+    <script src="../js/admin.js"></script>
+
+</body>
+</html>

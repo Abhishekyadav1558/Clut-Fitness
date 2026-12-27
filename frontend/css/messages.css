@@ -1,0 +1,237 @@
+/* =========================
+   CONTACT MESSAGES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080e0b;
+    color: #ffffff;
+    font-family: 'Oswald', sans-serif;
+    overflow-x: hidden;
+}
+
+/* PAGE HEADING */
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.page-heading h1 {
+    font-size: clamp(28px, 4vw, 38px);
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.page-heading h1::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    background: #a2ff27;
+    margin-top: 12px;
+    border-radius: 5px;
+    box-shadow: 0 0 12px #a2ff27;
+}
+
+.page-heading p {
+    color: #a5b1a7;
+    font-size: 15px;
+}
+
+/* MESSAGES CARD */
+
+.messages-table-container {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    background: #101b14;
+    border: 1px solid #263b2c;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* TABLE HEADING */
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.table-heading h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.table-heading span {
+    color: #a2ff27;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* TABLE RESPONSIVE */
+
+.table-responsive {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* TABLE */
+
+.messages-table-container table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.messages-table-container thead {
+    background: #18271d;
+}
+
+.messages-table-container th {
+    color: #a2ff27;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    white-space: normal;
+}
+
+.messages-table-container th,
+.messages-table-container td {
+    padding: 15px 10px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid #263b2c;
+    overflow-wrap: anywhere;
+}
+
+.messages-table-container td {
+    color: #d0d8d1;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.messages-table-container tbody tr {
+    transition: 0.3s;
+}
+
+.messages-table-container tbody tr:hover {
+    background: #18271d;
+}
+
+/* COLUMN WIDTHS */
+
+.messages-table-container th:nth-child(1),
+.messages-table-container td:nth-child(1) {
+    width: 5%;
+}
+
+.messages-table-container th:nth-child(2),
+.messages-table-container td:nth-child(2) {
+    width: 12%;
+}
+
+.messages-table-container th:nth-child(3),
+.messages-table-container td:nth-child(3) {
+    width: 17%;
+}
+
+.messages-table-container th:nth-child(4),
+.messages-table-container td:nth-child(4) {
+    width: 11%;
+}
+
+.messages-table-container th:nth-child(5),
+.messages-table-container td:nth-child(5) {
+    width: 13%;
+}
+
+.messages-table-container th:nth-child(6),
+.messages-table-container td:nth-child(6) {
+    width: 27%;
+}
+
+.messages-table-container th:nth-child(7),
+.messages-table-container td:nth-child(7) {
+    width: 15%;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .messages-table-container {
+        padding: 12px;
+    }
+
+    .messages-table-container th,
+    .messages-table-container td {
+        padding: 12px 7px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .table-heading {
+        flex-wrap: wrap;
+    }
+
+    .table-heading h2 {
+        font-size: 19px;
+    }
+
+    .messages-table-container {
+        padding: 10px;
+    }
+
+    .messages-table-container th,
+    .messages-table-container td {
+        padding: 9px 5px;
+        font-size: 10px;
+    }
+}
+
+
+/* FIX TABLE HEADER EXTRA SPACE */
+
+.messages-table-container table {
+    height: auto;
+}
+
+.messages-table-container thead {
+    height: auto;
+}
+
+.messages-table-container thead tr {
+    height: auto;
+}
+
+.messages-table-container thead th {
+    height: auto;
+    padding: 15px 10px;
+    line-height: 1.3;
+    vertical-align: middle;
+}
+
+.messages-table-container tbody tr {
+    height: auto;
+}
+
+.messages-table-container tbody td {
+    padding: 15px 10px;
+    line-height: 1.5;
+    vertical-align: middle;
+}
