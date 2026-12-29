@@ -62,13 +62,12 @@ const loginAdmin = async (req, res) => {
         });
 
     } catch (error) {
-        console.error("Admin Login Error:", error.message);
-
-        res.status(500).json({
-            success: false,
-            message: "Internal Server Error"
-        });
-    }
+    console.error("Login Error:", error);
+    res.status(500).json({
+        success: false,
+        message: error.message
+    });
+}
 };
 
 module.exports = { loginAdmin };
