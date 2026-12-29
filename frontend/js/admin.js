@@ -1,5 +1,5 @@
 
-const API_URL = "https://clut-fitness.onrender.com";
+const API_URL = "https://clut-fitness.onrender.com/api";
 
 // ==============================
 // ADMIN LOGIN
